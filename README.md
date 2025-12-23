@@ -132,18 +132,6 @@ curl http://localhost:8000/health
 python tests/test_scenarios.py
 ```
 
-## Architecture
-
-The system uses a multi-layered architecture:
-
-1. **Agent Layer**: LangGraph orchestrates multi-step reasoning
-2. **Tool Layer**: Custom tools for search and graph queries
-3. **GraphRAG Layer**: Combines vector similarity with graph traversal
-4. **Storage Layer**: Neo4j for graph data, Pinecone for vectors
-5. **API Layer**: FastAPI exposes REST endpoints
-
-See `docs/architecture.md` for detailed documentation.
-
 ## Technologies Used
 
 - **LangGraph**: Agent orchestration
